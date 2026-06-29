@@ -1,0 +1,24 @@
+canonical_identifier: bkk:krp/KR3eq079/v1
+canonical_location: https://kanripo.org/bkk/KR3eq079/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 醫學傳心錄
+  identifiers:
+    krp: KR3eq079
+  tags:
+    kr-categories: KR3eq
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eq079.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - seq: 1
+    filename: KR3eq079_001.yaml
+    hash: sha256:665d5503b90ecdce57c3f2426a2c9bfbe86fadec2bfb0628417a9745770a6645
+table_of_contents: []
+hash: sha256:727f50dd0827633b79cbcd2da9f13105adf12f0f3b8f0b4e0f0d76bf937307e2

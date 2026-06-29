@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3eq079/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 醫學傳心錄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eq079.xml
+hash: sha256:665d5503b90ecdce57c3f2426a2c9bfbe86fadec2bfb0628417a9745770a6645
